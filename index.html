@@ -151,12 +151,12 @@ footer{max-width:1100px;margin:auto;padding:0 max(16px,4vw) 28px;color:var(--mut
 const RL=['Duelist','Controller','Initiator','Sentinel'];
 const EMO={Duelist:'🔥',Controller:'💨',Initiator:'⚡',Sentinel:'🛡️'};
 const AG=[
-  ['Jett','Duelist','#8fd0e6'],['Phoenix','Duelist','#f08a3c'],['Reyna','Duelist','#b05bd6'],['Raze','Duelist','#f5a623'],['Yoru','Duelist','#4a66e0'],['Neon','Duelist','#2f8cff'],['Iso','Duelist','#7d5cf0'],['Waylay','Duelist','#e8c84a'],
-  ['Brimstone','Controller','#c8743a'],['Viper','Controller','#3fbf6a'],['Omen','Controller','#6a5cc0'],['Astra','Controller','#9b59d0'],['Harbor','Controller','#2aa3a3'],['Clove','Controller','#e07ab8'],
+  ['Jett','Duelist','#8fd0e6'],['Phoenix','Duelist','#f08a3c'],['Reyna','Duelist','#b05bd6'],['Raze','Duelist','#f5a623'],['Yoru','Duelist','#4a66e0'],['Neon','Duelist','#2f8cff'],['Iso','Duelist','#7d5cf0'],['Waylay','Duelist','#e8c84a'],['Hush','Duelist','#3fa7c9'],
+  ['Brimstone','Controller','#c8743a'],['Viper','Controller','#3fbf6a'],['Omen','Controller','#6a5cc0'],['Astra','Controller','#9b59d0'],['Harbor','Controller','#2aa3a3'],['Clove','Controller','#e07ab8'],['Miks','Controller','#5a8fe0'],
   ['Sova','Initiator','#4a8fe0'],['Breach','Initiator','#e0703a'],['Skye','Initiator','#6cc04a'],['KAY/O','Initiator','#8aa0b8'],['Fade','Initiator','#7a7fac'],['Gekko','Initiator','#a6d84a'],['Tejo','Initiator','#d9a441'],
   ['Sage','Sentinel','#5fd4c4'],['Cypher','Sentinel','#c9c2a4'],['Killjoy','Sentinel','#f2c230'],['Chamber','Sentinel','#c9a35a'],['Deadlock','Sentinel','#9fb0bc'],['Vyse','Sentinel','#c0607f'],['Veto','Sentinel','#5a86b8']
 ].map(([n,r,c])=>({n,r,c}));
-const IMG={Jett:'jett',Phoenix:'phoenix',Sage:'sage',Reyna:'reyna',Omen:'omen',Sova:'sova',Viper:'viper',Cypher:'cypher',Killjoy:'killjoy',Brimstone:'brimstone',Raze:'raze',Breach:'breach',Skye:'skye',Yoru:'yoru',Astra:'astra','KAY/O':'kayo',Chamber:'chamber',Neon:'neon',Fade:'fade',Harbor:'harbor',Gekko:'gekko',Deadlock:'deadlock',Iso:'iso',Clove:'clove'};
+const IMG={Jett:'jett',Phoenix:'phoenix',Sage:'sage',Reyna:'reyna',Omen:'omen',Sova:'sova',Viper:'viper',Cypher:'cypher',Killjoy:'killjoy',Brimstone:'brimstone',Raze:'raze',Breach:'breach',Skye:'skye',Yoru:'yoru',Astra:'astra','KAY/O':'kayo',Chamber:'chamber',Neon:'neon',Fade:'fade',Harbor:'harbor',Gekko:'gekko',Deadlock:'deadlock',Iso:'iso',Clove:'clove',Vyse:'vyse',Tejo:'tejo',Waylay:'waylay',Veto:'veto',Miks:'miks',Hush:'hush'};
 const art=a=>IMG[a.n]?`<img class="pic" src="agents/${IMG[a.n]}.webp" width="266" height="352" alt="${a.n}" draggable="false">`:chibi(a);
 const LINES=['Gas rush B!','Siapa pegang spike?','Eco lagi nih...','Jangan baiting ya','Ace incoming!','Aku main aman aja','Mid kosong!','Siap carry!','Plant di A?','Ulti udah siap!','Tolong heal dong','Rotate, rotate!','Nice try, bro','Aku lurk aja ya','Kok aku lagi?!','Wih, beruntung!'];
 const SKIN=['#f8d6ba','#efc29f','#dba27c','#bb7f59','#8f5c3d'];
