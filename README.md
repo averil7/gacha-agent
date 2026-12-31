@@ -10,4 +10,4 @@ Web kecil untuk gacha agent Valorant per party. Tulis nama pemain (satu per bari
 
 Cuma satu file statis (`index.html`), tanpa build step. Bisa langsung di-deploy ke Vercel atau dibuka di browser.
 
-Fan tool tidak resmi, tidak terafiliasi dengan Riot Games. Maskot chibi adalah desain orisinal.
+Fan tool tidak resmi, tidak terafiliasi dengan Riot Games. Gambar chibi agent ada di folder `agents/`; agent yang belum punya gambar (Waylay, Tejo, Vyse, Veto) memakai maskot chibi SVG orisinal.
